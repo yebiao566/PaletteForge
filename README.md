@@ -1,12 +1,40 @@
-# PaletteForge
+<p align="center">
+  <img src="logo.webp" alt="PaletteForge logo" width="160">
+</p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-[![Built with HTML/CSS/JS](https://img.shields.io/badge/built%20with-HTML%20%2B%20CSS%20%2B%20JS-blue.svg)](#)
+<h1 align="center">PaletteForge</h1>
+
+<p align="center">
+  <a href="https://yebiao566.github.io/PaletteForge/"><strong>▶ Live Demo</strong></a>
+  ·
+  <a href="#features">Features</a>
+  ·
+  <a href="#usage">Usage</a>
+  ·
+  <a href="#how-it-works">How It Works</a>
+  ·
+  <a href="#contributing">Contributing</a>
+</p>
+
+<p align="center">
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+  <a href="http://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
+  <img src="https://img.shields.io/badge/built%20with-HTML%20%2B%20CSS%20%2B%20JS-blue.svg" alt="Built with HTML/CSS/JS">
+  <img src="https://img.shields.io/badge/dependencies-0-success.svg" alt="Zero dependencies">
+</p>
 
 **PaletteForge** is a tiny, dependency-free color palette generator that runs entirely in your browser. Open one HTML file, hit generate, and get a harmonious five-color palette built on classic color-wheel rules — then copy the HEX codes or export the whole palette as CSS variables, ready to drop into your project.
 
-No build step. No server. No tracking. Just open `PaletteForge.html` and start forging palettes.
+No build step. No server. No tracking. Just open `PaletteForge.html` — or try the [live demo](https://yebiao566.github.io/PaletteForge/) — and start forging palettes.
+
+## Why PaletteForge?
+
+Most palette tools bury you in accounts, ads, and upsells before you can copy a single HEX code. PaletteForge is built for designers and developers who just need a good palette *now*:
+
+- **Instant** — one file, opens in milliseconds, works offline
+- **Principled** — every palette follows a real color-wheel harmony rule, not random noise
+- **Practical** — HEX copy and CSS variable export are one click away
+- **Private** — nothing leaves your browser; no analytics, no cookies
 
 ## Features
 
@@ -54,9 +82,17 @@ PaletteForge works in the **HSL color space** (Hue, Saturation, Lightness), beca
 
 Locked colors are simply skipped during regeneration, so the new colors are always generated around the ones you kept.
 
+## Roadmap
+
+- [ ] Named color labels (closest named color for each swatch)
+- [ ] Palette history with undo
+- [ ] PNG / SVG palette export
+- [ ] Shareable palette URLs
+- [ ] Accessibility contrast checker (WCAG ratios between palette colors)
+
 ## Contributing
 
-Contributions are welcome! Fork the repo, make your change in `PaletteForge.html`, and open a pull request. Ideas on the wishlist: named color labels, palette history, and PNG export.
+Contributions are welcome! Fork the repo, make your change in `PaletteForge.html`, and open a pull request. Bug reports and feature ideas via [Issues](https://github.com/yebiao566/PaletteForge/issues) are appreciated — please include your browser and steps to reproduce for bugs.
 
 ## License
 
